@@ -78,7 +78,7 @@
   font-size: 30px;
 }
 .phone-image {
-  background-image: url('/iphone 17 Pro.jpg');
+  background-image: url('iphone 17 Pro.jpg');
   background-size: cover;
   background-position: center;
   height: 700px;
@@ -90,7 +90,7 @@
   margin-top: 30px;
 }
 .phone-air-image {
-  background-image: url('/iphone_air.jpg    ');
+  background-image: url('iphone_air.jpg    ');
   background-size: cover;
   background-position: center;
   height: 700px;
@@ -120,7 +120,7 @@
   margin-top: 80px;
 }
 .iphone-17-image {
-  background-image: url('/iphone_17.jpg');
+  background-image: url('iphone_17.jpg');
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center;
@@ -149,7 +149,7 @@
   margin-top: 30px;
 }
 .Airpods-image {
-  background-image: url('/AirPods.jpg');
+  background-image: url('AirPods.jpg');
   background-size: contain;
   background-position: center;
   height: 600px;
@@ -192,7 +192,7 @@
   padding-right: 60px;
 }
 .watch-image {
-   background-image: url("/apple-watch-series-11__cim89z1i9spe_og.png");
+   background-image: url("apple-watch-series-11__cim89z1i9spe_og.png");
   background-size: cover;
   background-position: center;
   height: 700px;
@@ -213,7 +213,7 @@
   margin-top: 30px;
 }
 .watch-SE-3-image {
-  background-image: url("/brand-shop-apple-watch-se3.jpeg");
+  background-image: url("brand-shop-apple-watch-se3.jpeg");
   background-size: cover;
   background-position: center;
   height: 700px;
@@ -235,7 +235,7 @@
   margin-top: 30px;
 }
 .watch-ultra-image {
-  background-image: url("/hero_endframe.jpg");
+  background-image: url("hero_endframe.jpg");
   background-size: cover;
   background-position: center;
   height: 700px;
@@ -259,7 +259,7 @@
   justify-content: center;
 }
 .deals-image {
-  background-image: url("/trade_in_offers_new2.png");
+  background-image: url("trade_in_offers_new2.png");
   background-size: cover;
   background-position: center;
   height: 700px;
@@ -280,7 +280,7 @@
   margin-top: 30px;
 }
 .trade-image {
-  background-image: url("/iphone-card.jpeg");
+  background-image: url("iphone-card.jpeg");
   background-size: cover;
   background-position: center;
   height: 700px;
@@ -375,19 +375,19 @@
   scroll-snap-align: start;
 }
 #Drama-1 {
-  background-image: url("/The Morning Show.png");
+  background-image: url("The Morning Show.png");
   background-size: cover;
   height: 1000px;
   width: 100%;
 }
 #Comedy-1 {
-  background-image: url("/images.jpeg");
+  background-image: url("images.jpeg");
   background-size: cover;
   height: 1000px;
   width: 70vw;
 }
 #Game {
-  background-image: url("/Season Pass.png");
+  background-image: url("Season Pass.png");
   background-size: cover;
   height: 1000px;
   width: 70vw;
@@ -404,43 +404,43 @@ button {
   font-size: 35px;
 }
 #Thriller-1 {
-  background-image: url("/Severance.jpg");
+  background-image: url("Severance.jpg");
   background-size: cover;
   height: 1000px;
   width: 70vw;
 }
 #Thriller-2 {
-  background-image: url("/images (2).jpeg");
+  background-image: url("images (2).jpeg");
   background-size: cover;
   height: 1000px;
   width: 70vw;
 }
 #Comedy-2 {
-  background-image: url("/platonic.jpg");
+  background-image: url("platonic.jpg");
   background-size: cover;
   height: 1000px;
   width: 70vw;
 }
 #Sci-Fi {
-  background-image: url("/Invasion.jpg");
+  background-image: url("Invasion.jpg");
   background-size: cover;
   height: 1000px;
   width: 70vw;
 }
 #Comedy-3 {
-  background-image: url("/Ted Lasso.png");
+  background-image: url("Ted Lasso.png");
   background-size: cover;
   height: 1000px;
   width: 70vw;
 }
 #Romance {
-  background-image: url("/All of you.jpg");
+  background-image: url("All of you.jpg");
   background-size: cover;
   height: 1000px;
   width: 70vw;
 }
 #Thriller-3 {
-  background-image: url("/Slow Hroses.jpg");
+  background-image: url("Slow Hroses.jpg");
   background-size: cover;
   height: 1000px;
   width: 70vw;
